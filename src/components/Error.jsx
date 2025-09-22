@@ -6,7 +6,7 @@ const Error = () => {
   const navigate = useNavigate();
   
   return (
-    <div>
+    <div className="job-details">
       <h3>An error occured..</h3>
       <p>{error.message}</p>
       <button onClick={()=>navigate('/')}>Go to Homepage</button>
